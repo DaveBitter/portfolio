@@ -4,21 +4,23 @@ import { useEffect, useRef, useCallback } from "react";
 import * as d3 from "d3";
 
 const SKILLS_DATA: Array<{ label: string; value: number }> = [
-  { label: "Technical Leadership", value: 0.92 },
-  { label: "Team Management", value: 0.9 },
-  { label: "Career Development", value: 0.88 },
-  { label: "Technical Standards", value: 0.85 },
-  { label: "AI Workflows", value: 0.82 },
-  { label: "Front-end Engineer", value: 0.95 },
-  { label: "Developer Advocacy", value: 0.9 },
-  { label: "UX Collaboration", value: 0.78 },
+  { label: "Leadership", value: 0.95 },
+  { label: "Coaching", value: 0.9 },
+  { label: "Strategy", value: 0.65 },
+  { label: "AI Adoption", value: 0.8 },
+  { label: "Product Ownership", value: 0.7 },
+  { label: "Engineering", value: 0.9 },
+  { label: "Speaking", value: 0.85 },
+  { label: "Standards", value: 0.75 },
 ];
 
 const DEFAULT_SIZE = 400;
 const GRID_LEVELS = [0.25, 0.5, 0.75, 1];
 const DATA_FILL = "rgba(255, 84, 32, 0.3)";
 const DATA_STROKE = "#ff5420";
-const LABEL_OFFSET = 1.15;
+const LABEL_OFFSET = 1.1;
+// Leaves room for the labels, so they stay on screen on small viewports
+const RADIUS_SCALE = 0.68;
 
 function getThemeColors() {
   const style = getComputedStyle(document.documentElement);
@@ -34,7 +36,7 @@ function renderChart(container: SVGSVGElement | null, width: number, height: num
   d3.select(container).selectAll("*").remove();
 
   const size = Math.min(width, height, DEFAULT_SIZE);
-  const radius = size / 2;
+  const radius = (size / 2) * RADIUS_SCALE;
   const centerX = width / 2;
   const centerY = height / 2;
 
