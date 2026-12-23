@@ -1,16 +1,19 @@
 ---
 items:
   - key: "pageDescription"
-    value: Senior front-end consultant, developer advocate, Google Developer Expert for Web, and engineering manager who builds web applications, leads technical teams, and shares practical knowledge with developers.
+    value: Technology leader and engineering manager at iO, Google Developer Expert for Web and developer advocate who helps people and teams grow, builds web applications and shares practical knowledge.
   - key: "greetingIntro"
     value: >-
-      I build sophisticated web applications, lead technical teams, and turn complex ideas into practical knowledge for developers.
+      I help people and teams grow, build web applications, and turn complex ideas into practical knowledge for developers.
   - key: "elevatorPitch"
     value: >-
-      I combine deep technical expertise in React.js, Next.js, and TypeScript with people leadership, architecture, and developer advocacy. As a Senior Front-end Consultant, Developer Advocate, Google Developer Expert for Web, and Engineering Manager, I build sophisticated, user-centered web applications while developing high-performing technical teams.
+      I'm a technology leader who helps people and teams grow. At iO, I lead a tech consultancy practice of 30+ people in Amsterdam, help shape the company's secondment proposition nationally and drive how our engineers work with AI. I also lead iO TalentHub, the company's central operational hub.
 
 
-      At iO, I lead a department of 35+ seconded consultants, provide strategic career guidance, and help establish technical standards across teams. I also continue to turn complex technical concepts into accessible knowledge through speaking, writing, mentorship, and AI-powered product work that improves how consultants and managers deliver value.
+      I enjoy creating the processes, standards and tools that bring clarity and give people room to do their best work. That rests on a solid technical base: over ten years of building web applications with React, Next.js and TypeScript, from architecture and design systems to AI-powered products.
+
+
+      As a Google Developer Expert for Web, I share what I learn through talks, articles and training. AI makes great engineering even more valuable, and I like helping teams turn it into a shared way of working. But growth starts with people: seeing potential early, giving others ownership and supporting them in their next step.
   - key: "latestLead"
     value: A mix of talks, articles, Quick Bits and Friday Tips — whatever I've been up to lately.
   - key: "articlesLead"

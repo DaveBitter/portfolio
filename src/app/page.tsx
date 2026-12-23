@@ -18,7 +18,7 @@ import { getAllContentWithFridayTips, getCopy } from "@/lib/content";
 import { buildHomePageJsonLd } from "@/lib/structured-data";
 
 const TITLE_LINE =
-  "Senior Front-end Consultant · Developer Advocate · Google Developer Expert for Web · Engineering Manager";
+  "Engineering Manager · Product Owner & Technical Lead · Google Developer Expert for Web · Developer Advocate";
 
 export default async function HomePage() {
   const copy = getCopy();

@@ -19,11 +19,11 @@ const publicSans = Public_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Dave Bitter - Senior Front-end Consultant & Engineering Manager",
+    default: "Dave Bitter - Engineering Manager & Technology Leader",
     template: "%s | Dave Bitter",
   },
   description:
-    "Front-end consultant, developer advocate, and engineering manager who writes about web development, speaks at conferences, and occasionally makes things that work.",
+    "Technology leader, engineering manager, and Google Developer Expert for Web who helps people and teams grow, writes about web development, speaks at conferences, and occasionally makes things that work.",
   metadataBase: new URL("https://www.davebitter.com"),
   manifest: "/manifest.webmanifest",
   icons: {
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "Dave Bitter - Senior Front-end Consultant & Engineering Manager",
+        alt: "Dave Bitter - Engineering Manager & Technology Leader",
       },
     ],
   },

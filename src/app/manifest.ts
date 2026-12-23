@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Dave Bitter",
     short_name: "Dave Bitter",
     description:
-      "I am a Senior Front-end Consultant, Developer Advocate, and Google Developer Expert for Web. Here, you can find my resume, a collection of my articles covering a wide range of topics and get in contact.",
+      "I am an Engineering Manager, Product Owner & Technical Lead, Google Developer Expert for Web, and Developer Advocate. Here, you can find my resume, a collection of my articles covering a wide range of topics and get in contact.",
     start_url: "/",
     display: "standalone",
     background_color: "#222222",

@@ -4,13 +4,13 @@ import { useEffect, useRef, useCallback } from "react";
 import * as d3 from "d3";
 
 const SKILLS_DATA: Array<{ label: string; value: number }> = [
-  { label: "Front-end Engineer", value: 0.95 },
   { label: "Technical Leadership", value: 0.92 },
   { label: "Team Management", value: 0.9 },
-  { label: "Developer Advocacy", value: 0.9 },
-  { label: "AI Workflows", value: 0.82 },
-  { label: "Technical Standards", value: 0.85 },
   { label: "Career Development", value: 0.88 },
+  { label: "Technical Standards", value: 0.85 },
+  { label: "AI Workflows", value: 0.82 },
+  { label: "Front-end Engineer", value: 0.95 },
+  { label: "Developer Advocacy", value: 0.9 },
   { label: "UX Collaboration", value: 0.78 },
 ];
 

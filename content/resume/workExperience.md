@@ -4,13 +4,13 @@ items:
     companyWebsite: https://www.iodigital.com
     body: ""
     roles:
-      - role: Technical Lead
-        startDate: 2025-10-01T00:00:00.000Z
-        endDate: 2025-10-01T00:00:00.000Z
-        present: true
       - role: Engineering Manager
         startDate: 2024-06-01T00:00:00.000Z
         endDate: 2024-06-01T00:00:00.000Z
+        present: true
+      - role: Product Owner & Technical Lead
+        startDate: 2025-10-01T00:00:00.000Z
+        endDate: 2025-10-01T00:00:00.000Z
         present: true
       - role: Senior Front-end Consultant
         startDate: 2021-06-01T00:00:00.000Z
@@ -26,78 +26,84 @@ items:
     city: Amsterdam
     countryCode: NL
     subEntries:
-      - title: Technical Lead — iO Resumator
-        startDate: 2025-10-01T00:00:00.000Z
-        endDate: 2025-10-01T00:00:00.000Z
-        present: true
-        body: >-
-          Technical Lead on iO Resumator, an internal platform supporting iO's secondment delivery model. Led the evolution of the product from a resume maintenance tool into a broader talent, proposal, and manager enablement platform, driving architecture, AI integration, product quality, and adoption across consultants and managers.
-
-
-          * Led the platform architecture migration from a React SPA to a unified Next.js App Router architecture, introducing server-side data services, standardized API routes, typed CRUD services, and stronger ownership and security boundaries
-
-          * Built and evolved AI-powered workflows covering resume import with automatic content extraction, translation, motivation writing, vacancy tailoring, resume optimization, interview preparation, and match explanations
-
-          * Optimized AI model usage and costs with usage and cost telemetry, while maintaining stakeholder communication and advocating for product adoption across the organization
-
-          * Developed manager-facing tools including semantic candidate search, the Match Tool, Client Network, resume peek overlays, overview metrics, release notes, AI Costs dashboard, and duplicate resume resolution workflows
-
-          * Improved resume quality and user experience through tailored versions, inline optimizer fixes, profile and image handling, OpenGraph previews, localized UI and content, and better PDF and editor behavior
-
-          * Initiated the RBAC (role-based access control) feature to improve platform usability for large organizations and drive more efficient workflows across iO
-
-          * Hardened delivery quality by expanding Cypress and Vitest coverage, stabilizing flaky end-to-end flows, improving fixture ownership, and accelerating CI/CD with parallel lint, typecheck, test, and deployment pipelines
       - title: Engineering Manager
         startDate: 2024-06-01T00:00:00.000Z
         endDate: 2024-06-01T00:00:00.000Z
         present: true
         body: >-
-          As Engineering Manager at iO, I lead a department of approximately 35 seconded consultants, focusing on exceeding client expectations while fostering a productive team environment. I am responsible for the professional development of all team members throughout their career journey, while continuing my Developer Advocate role to strengthen the organization's market position.
+          I lead the tech consultancy practice in Amsterdam, a team of 30+ people, and help shape iO's secondment proposition nationally. We've built one aligned way of working, with standardised and optimised processes that help consultants, clients and iO grow.
 
 
-          * Provided strategic career guidance that resulted in significant professional advancement across the team, including successfully guiding role transitions and supporting specialized technical interests to increase growth
+          * Introduced a people management layer, so more consultants get close guidance and managers grow as leaders
 
-          * Helped team members secure placements at key clients, ensuring successful career progression and client satisfaction
+          * Coach colleagues into leadership roles, giving them ownership and visibility
 
-          * Initiated technical standards across campus and developed standardized documentation for critical workflows to improve consistency and efficiency
+          * Help consultants grow through clear goals, new roles and placements at key clients
 
-          * Implemented clear goal-setting frameworks with measurable objectives to track and support team member development
+          * Standardised performance, delivery and tooling, documented centrally and available across the organisation
 
-          * Connected different technical teams to enable cross-organizational knowledge sharing and drive innovation across the organization
+          * Drove the certification of engineers in AI-assisted development, including an exam and certificate
 
-          * Regularly spoke at conferences, wrote for the company technical blog, and organized industry meetups to create valuable business opportunities across multiple sectors
+          * Work with Sales and Recruitment on a clear story about what iO's consultants bring to clients
+
+          * Work with clients and consultants to keep improving delivery
+
+          * Share thought leadership through talks, inspiration sessions, meetups and iO's tech blog, and help teams put it into practice with hands-on training and operational support
+      - title: Product Owner & Technical Lead — iO TalentHub
+        startDate: 2025-10-01T00:00:00.000Z
+        endDate: 2025-10-01T00:00:00.000Z
+        present: true
+        body: >-
+          I drive iO TalentHub, the central operational hub for iO. It supports people at every level, from developers to senior leadership, with the information and tools they need in their daily work. I set the vision, bring the different needs together and guide the platform from idea to adoption.
+
+
+          * Grew the product from a resume tool into a platform used across iO's daily operations
+
+          * Shape the product direction together with stakeholders across iO
+
+          * Bring talent profiles, matching, proposals, client networks and management insights together in one place
+
+          * Create shared standards and processes that teams across iO can build on
+
+          * Give colleagues ownership of key features and support them in making those a success
+
+          * Introduced a solid AI foundation on both sides: an agentic engineering setup for building the platform, and AI features that simplify daily work for the people using it
+
+          * Built AI workflows for resume import, translation, vacancy tailoring, interview preparation and match explanations, with insight into usage and costs
+
+          * Led the migration from a React SPA to the Next.js App Router, with server-side data services, typed services and standardised API routes
+
+          * Introduced semantic candidate search and role-based access control
+
+          * Strengthened quality and release speed with Cypress and Vitest coverage and parallel CI/CD pipelines
       - title: Senior Front-end Consultant — ANWB
         startDate: 2021-06-01T00:00:00.000Z
         endDate: 2024-08-01T00:00:00.000Z
         present: false
         body: >-
-          I contributed to the ANWB Design System - Poncho as a member of the Design System team, supporting over 60 developers and 40 designers across more than 100 web applications. My work focused on delivering architectural solutions and providing reliable support to front-end developers throughout the organization.
+          I helped shape Poncho, ANWB's design system, supporting over 60 developers and 40 designers across more than 100 web applications.
 
 
-          * Established a new way of working between development and design teams for design tokens through the Design System, requiring both technical expertise and stakeholder management
+          * Introduced a new way of working between design and development, built around design tokens
 
-          * Provided major architectural solutions for the organization, playing an essential role in any significant change to ANWB's development processes as they all originated with Poncho
+          * Aligned stakeholders across the organisation and built support for major changes
 
-          * Leveraged soft skills to align and gain buy-in from all stakeholders while simultaneously developing technical solutions to support organizational initiatives
+          * Guided architectural decisions that shaped how ANWB builds its web applications
 
-          * Served as a dependable support system to all front-end developers at ANWB, addressing questions about Poncho and providing guidance on development decisions
-
-          * Operated in versatile roles spanning technical, business-focused, and related areas to ensure successful implementation of the Design System across the organization
+          * Was a trusted point of contact for front-end developers across the organisation
   - company: Mirabeau
     companyWebsite: https://www.mirabeau.nl
     body: >-
-      I served as a Senior Front-end Developer at Mirabeau, building interactive web applications and front-end component libraries using React.js and Next.js. I took on multiple roles including visual designer, interaction designer, back-end developer, and DevOps engineer, actively participating in the design and development process from start to finish.
+      I built web applications and component libraries for a range of clients, using React, Next.js and TypeScript, and connected design, front-end and back-end teams.
 
 
-      * Developed interactive web applications using React.js and Next.js, handling both front-end and back-end development responsibilities
+      * Coached front-end developers of all levels in their growth
 
-      * Built component libraries using HTML, CSS (SASS), and vanilla JavaScript for use by development teams and standalone websites
+      * Led knowledge sharing through workshops, guest lectures, articles and meetups
 
-      * Acted as a bridge between design, front-end, and back-end teams, serving as a valuable point of contact for various stakeholders through strong communication abilities and natural confidence
+      * Was a natural point of contact between disciplines and stakeholders
 
-      * Led knowledge sharing initiatives including code reviews, presentations, articles, guest lectures, workshops, and meetups
-
-      * Coached front-end developers of all seniority levels, helping them grow in a meaningful way
+      * Contributed from first design to final delivery, across design, front-end, back-end and DevOps
     roles:
       - role: Senior Front-end Developer
         startDate: 2021-01-01T00:00:00.000Z
@@ -115,18 +121,14 @@ items:
   - company: ViriCiti
     companyWebsite: https://www.viriciti.com
     body: >-
-      I was responsible for designing and building interactive real-time front-end data visualization and monitoring applications for electric vehicles and charging stations at ViriCiti, serving as a full-stack developer handling front-end development, visual design, interaction design, back-end development, and DevOps engineering.
+      I designed and built real-time applications for monitoring electric vehicles and charging stations with React and Node.js, owning the full process from user research to development.
 
 
-      * Built interactive web applications using React.js and Node.js, maintaining sole responsibility for the entire design and development process
+      * Defined one visual style and set of components across the product suite
 
-      * Created user experience and visual designs for real-time data visualization applications, defining an overall visual style for all products
+      * Used interviews and user tests to shape product decisions
 
-      * Conducted user interviews and tests to inform design decisions and ensure applications met user needs
-
-      * Designed components and worked on visual explorations to establish a cohesive design system across the product suite
-
-      * Collaborated closely with the back-end team for a significant portion of the role to ensure seamless integration between front-end and back-end systems
+      * Worked closely with the back-end team to bring real-time data to life
     roles:
       - role: Front-end Developer
         startDate: 2016-08-01T00:00:00.000Z
@@ -140,18 +142,7 @@ items:
   - company: Wallscope
     companyWebsite: https://www.wallscope.co.uk
     body: >-
-      Completed a short-term academic project for Wallscope and the NHS, focusing on developing a linked data visualization solution to improve healthcare data accessibility and interpretation.
-
-
-      * Worked with SPARQL Query Language to query and retrieve linked data from healthcare databases
-
-      * Implemented RDF (Resource Description Framework) to structure and represent healthcare data relationships
-
-      * Applied natural language processing techniques to enhance data interpretation and user interaction
-
-      * Contributed to the development of visualization tools that made complex NHS linked data more accessible and understandable
-
-      * Gained hands-on experience with semantic web technologies in a real-world healthcare context
+      I worked on an academic project with the NHS in Edinburgh, making linked healthcare data easier to explore and understand through visualisation. I used SPARQL, RDF and natural language processing to query, structure and interpret the data.
     roles:
       - role: Front-end Developer
         startDate: 2017-05-01T00:00:00.000Z
@@ -165,18 +156,7 @@ items:
   - company: Cohere
     companyWebsite: https://www.maxem.io
     body: >-
-      During my internship at Cohere, I developed an interactive front-end application for visualizing real-time energy data, including energy use, generation metrics, and electric vehicle charging information.
-
-
-      * Built front-end components and functionalities for the energy data visualization platform
-
-      * Served as front-end developer, visual designer, interaction designer, and back-end developer across multiple aspects of the project
-
-      * Designed and implemented the user interface to display real-time energy consumption and generation data
-
-      * Developed features to integrate and visualize electric vehicle charging data within the platform
-
-      * Applied full-stack development skills similar to previous roles at ViriCiti and Mirabeau to deliver a comprehensive solution
+      During my internship at Cohere, I designed and built an interactive application that visualises real-time energy use, energy generation and electric vehicle charging.
     roles:
       - role: Front-end Developer
         startDate: 2016-05-01T00:00:00.000Z

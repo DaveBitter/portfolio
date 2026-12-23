@@ -7,7 +7,7 @@ const PERSON_ID = `${SITE_URL}/#person`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 const PERSON_IMAGE = `${SITE_URL}/img/dave.webp`;
 const PERSON_DESCRIPTION =
-  "Senior Front-end Consultant, Developer Advocate, Google Developer Expert for Web, and Engineering Manager based in Amsterdam.";
+  "Engineering Manager, Product Owner & Technical Lead, Google Developer Expert for Web, and Developer Advocate based in Amsterdam.";
 const SOCIAL_URLS = [
   "https://github.com/DaveBitter",
   "https://www.linkedin.com/in/davebitter/",
@@ -133,18 +133,20 @@ function buildPerson() {
     description: PERSON_DESCRIPTION,
     email: "mailto:dave.bitter@iodigital.com",
     jobTitle:
-      "Senior Front-end Consultant, Developer Advocate, Google Developer Expert for Web, and Engineering Manager",
+      "Engineering Manager, Product Owner & Technical Lead, Google Developer Expert for Web, and Developer Advocate",
     knowsAbout: [
+      "Engineering management",
+      "Technical leadership",
+      "Team management",
+      "Career development",
+      "Product ownership",
+      "Artificial intelligence",
+      "Agentic engineering",
+      "Developer advocacy",
       "Front-end development",
       "React",
       "Next.js",
       "TypeScript",
-      "Technical leadership",
-      "Developer advocacy",
-      "Engineering management",
-      "Artificial intelligence",
-      "Team management",
-      "Career development",
     ],
     homeLocation: {
       "@type": "Place",
@@ -169,7 +171,7 @@ export function buildSiteJsonLd() {
         url: SITE_URL,
         name: SITE_NAME,
         description:
-          "Senior front-end consultant, developer advocate, Google Developer Expert for Web, and engineering manager who builds web applications, leads technical teams, and shares practical knowledge with developers.",
+          "Technology leader and engineering manager at iO, Google Developer Expert for Web and developer advocate who helps people and teams grow, builds web applications and shares practical knowledge.",
         inLanguage: "en",
         publisher: { "@id": PERSON_ID },
       },

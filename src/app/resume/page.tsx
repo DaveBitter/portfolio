@@ -21,7 +21,7 @@ import { buildResumePageJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 
 const PROFESSIONAL_TITLE =
-  "Senior Front-end Consultant, Developer Advocate, Google Developer Expert for Web, and Engineering Manager";
+  "Engineering Manager, Product Owner & Technical Lead, Google Developer Expert for Web, and Developer Advocate";
 
 export const metadata: Metadata = {
   title: "Resume",
@@ -62,8 +62,8 @@ export default function ResumePage() {
                   <ScrambleText text="Dave Bitter" trigger="mount" />
                 </Heading>
                 <Text size="3" color="gray" align="center">
-                  Senior Front-end Consultant · Developer Advocate · Google Developer
-                  Expert for Web · Engineering Manager
+                  Engineering Manager · Product Owner &amp; Technical Lead · Google
+                  Developer Expert for Web · Developer Advocate
                 </Text>
                 <Box mt="2">
                   <Socials />
